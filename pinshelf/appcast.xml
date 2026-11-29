@@ -3,25 +3,25 @@
     <channel>
         <title>Pinshelf</title>
         <item>
-            <title>0.2.1</title>
-            <pubDate>Mon, 30 Nov 2026 03:14:56 +0900</pubDate>
+            <title>0.2.2</title>
+            <pubDate>Mon, 30 Nov 2026 03:36:16 +0900</pubDate>
             <link>https://github.com/nexy-apps/pinshelf</link>
-            <sparkle:version>11</sparkle:version>
-            <sparkle:shortVersionString>0.2.1</sparkle:shortVersionString>
+            <sparkle:version>12</sparkle:version>
+            <sparkle:shortVersionString>0.2.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description xml:lang="ja" sparkle:format="markdown"><![CDATA[## この版の変更（0.2.1）
+            <description xml:lang="ja" sparkle:format="markdown"><![CDATA[## この版の変更（0.2.2）
 
 
-### 変えたこと
+### 直したこと
 
-- **言語を選んだあとの「開き直す」の案内を、選んだ言語で出すようにしました。** いまの画面の言語が読めなくても、何をすればよいか分かります（英語の画面で「日本語」を選ぶと、「Pinshelf を開き直すと、選んだ言語になります。」と日本語で出ます）
+- **ソースからビルドするときの `make stop` の知らせで、pid が文字化けしていたのを直しました。** 「Pinshelf Dev を終了します（pid 123。…）」のように、止めたアプリの pid が正しく出ます。アプリの動きは 0.2.1 と同じです
 
 ]]></description>
-            <description xml:lang="en" sparkle:format="markdown"><![CDATA[## What’s New in 0.2.1
+            <description xml:lang="en" sparkle:format="markdown"><![CDATA[## What’s New in 0.2.2
 
-After you choose a language in Settings > General > Language, the message and the "Reopen" button now appear in the language you chose, so you can read them even if you can't read the current language.
+Fixed garbled text in the `make stop` message when building from source (the process ID now appears correctly). The app itself works the same as 0.2.1.
 ]]></description>
-            <enclosure url="https://github.com/nexy-apps/pinshelf/releases/download/v0.2.1-beta.1/Pinshelf-0.2.1-beta.1.zip" length="3661640" type="application/octet-stream" sparkle:edSignature="uT1tr1CE03DuCwHen3JK02FQe0XJGBYf36fqrI/WRYTGYJD0Uss47MLFDLmJ/cgOaWcMYD14PWgSeXhlugceCQ=="/>
+            <enclosure url="https://github.com/nexy-apps/pinshelf/releases/download/v0.2.2-beta.1/Pinshelf-0.2.2-beta.1.zip" length="3661645" type="application/octet-stream" sparkle:edSignature="wYgZD6XvMhceW69TREdvPlAhIIh5gDgT4Di5Dqpt/Xz+o1UR6b1FcLUTznvjQmNJABe2hssEA6wzBkqFTBFFCw=="/>
         </item>
     </channel>
 </rss>
