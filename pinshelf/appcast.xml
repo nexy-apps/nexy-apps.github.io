@@ -3,31 +3,25 @@
     <channel>
         <title>Pinshelf</title>
         <item>
-            <title>0.2.0</title>
-            <pubDate>Mon, 30 Nov 2026 03:03:05 +0900</pubDate>
+            <title>0.2.1</title>
+            <pubDate>Mon, 30 Nov 2026 03:14:56 +0900</pubDate>
             <link>https://github.com/nexy-apps/pinshelf</link>
-            <sparkle:version>10</sparkle:version>
-            <sparkle:shortVersionString>0.2.0</sparkle:shortVersionString>
+            <sparkle:version>11</sparkle:version>
+            <sparkle:shortVersionString>0.2.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description xml:lang="ja" sparkle:format="markdown"><![CDATA[## この版の変更（0.2.0）
+            <description xml:lang="ja" sparkle:format="markdown"><![CDATA[## この版の変更（0.2.1）
 
-
-### 新しいこと
-
-- **英語の画面で使えるようにしました。** Mac のいちばん上の言語が日本語なら日本語、それ以外なら英語で出ます。メニュー・設定・棚のほか、不具合の報告・改善の依頼のフォームも英語になります
-- **設定で画面の言語を選べるようにしました。** 設定の「一般」→「言語」で、「自動」「日本語」「English」から選べます。変えたら「開き直す」を押すと、その言語で開き直します（棚の中身はそのまま残ります）
 
 ### 変えたこと
 
-- **名前のない棚をお気に入りにしたときの仮の名前を、「#1」「#2」のようにしました。** 前は「棚 1」でした。すでに付いている名前は、そのまま残ります
-- **クリップボードから入れた画像のファイル名を、画面の言語に合わせるようにしました。** 英語の画面では「Clipboard 2026-11-30 10.15.30.png」のようになります
+- **言語を選んだあとの「開き直す」の案内を、選んだ言語で出すようにしました。** いまの画面の言語が読めなくても、何をすればよいか分かります（英語の画面で「日本語」を選ぶと、「Pinshelf を開き直すと、選んだ言語になります。」と日本語で出ます）
 
 ]]></description>
-            <description xml:lang="en" sparkle:format="markdown"><![CDATA[## What’s New in 0.2.0
+            <description xml:lang="en" sparkle:format="markdown"><![CDATA[## What’s New in 0.2.1
 
-Pinshelf is now available in English. It uses Japanese if your Mac's primary language is Japanese, and English otherwise — including the bug report / feature request form. You can also choose the language in Settings > General > Language; click "Reopen" to switch (your shelves are kept). Unnamed shelves you add to favorites are now named "#1", "#2", and so on (existing names are kept), and images added from the clipboard are named in the interface language.
+After you choose a language in Settings > General > Language, the message and the "Reopen" button now appear in the language you chose, so you can read them even if you can't read the current language.
 ]]></description>
-            <enclosure url="https://github.com/nexy-apps/pinshelf/releases/download/v0.2.0-beta.1/Pinshelf-0.2.0-beta.1.zip" length="3660859" type="application/octet-stream" sparkle:edSignature="kIKLBG+6Ic7LGSLdx2ZPRBkUztfQfn+r+XNd8507nwxfMpN2XqUeMzuuAUrBPMCvN7bgY6n/M8cxKv+1REmmCw=="/>
+            <enclosure url="https://github.com/nexy-apps/pinshelf/releases/download/v0.2.1-beta.1/Pinshelf-0.2.1-beta.1.zip" length="3661640" type="application/octet-stream" sparkle:edSignature="uT1tr1CE03DuCwHen3JK02FQe0XJGBYf36fqrI/WRYTGYJD0Uss47MLFDLmJ/cgOaWcMYD14PWgSeXhlugceCQ=="/>
         </item>
     </channel>
 </rss>
