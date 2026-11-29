@@ -3,32 +3,25 @@
     <channel>
         <title>Pinshot</title>
         <item>
-            <title>0.3.1</title>
-            <pubDate>Mon, 30 Nov 2026 03:15:13 +0900</pubDate>
+            <title>0.3.2</title>
+            <pubDate>Mon, 30 Nov 2026 03:37:17 +0900</pubDate>
             <link>https://github.com/nexy-apps/pinshot</link>
-            <sparkle:version>11</sparkle:version>
-            <sparkle:shortVersionString>0.3.1</sparkle:shortVersionString>
+            <sparkle:version>12</sparkle:version>
+            <sparkle:shortVersionString>0.3.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description xml:lang="ja" sparkle:format="markdown"><![CDATA[## この版の変更（0.3.1）
+            <description xml:lang="ja" sparkle:format="markdown"><![CDATA[## この版の変更（0.3.2）
 
-
-### 新しいこと
-
-- **英語の画面で使えるようにしました。** Mac のいちばん上の言語が日本語なら日本語、それ以外なら英語で出ます。メニュー・設定・範囲を選ぶ画面・浮かせた画像の操作バーと編集のツールバー・履歴のほか、不具合の報告・改善の依頼のフォームも英語になります
-- **設定で画面の言語を選べるようにしました。** 設定の「一般」→「言語」で、「自動」「日本語」「English」から選べます。変えたら「開き直す」を押すと、その言語で開き直します（浮かせていた画像は、そのまま戻ります）
 
 ### 変えたこと
 
-- **保存先を種類ごとに分けるときのフォルダの名前を、「Images」「GIF」「Videos」にしました。** 画面の言語によらず、この名前です。前の版で作られた「画像」「動画」のフォルダは、そのまま残りますが、これからは使いません
-- **録画のファイル名を「Pinshot Recording 日付 時刻」にしました。** 画面の言語によらず、この名前です。前の版で録ったファイルの名前は変わりません
-- **画面収録を許可したあとの「Pinshot を再起動」で、前の Pinshot が終わるのを待ってから開き直すようにしました。** 浮かせていた画像を保存し終えてから、新しい Pinshot が動き始めます
+- **画面の言葉（日本語と英語）を扱う中の作りを整えました。** 見た目や使い方は変わりません
 
 ]]></description>
-            <description xml:lang="en" sparkle:format="markdown"><![CDATA[## What’s New in 0.3.1
+            <description xml:lang="en" sparkle:format="markdown"><![CDATA[## What’s New in 0.3.2
 
-Pinshot is now available in English. It uses Japanese if your Mac's primary language is Japanese, and English otherwise — including the bug report / feature request form. You can also choose the language in Settings > General > Language; click "Reopen" to switch (your pinned images are kept). When saving into separate folders by type, the folders are now named "Images", "GIF", and "Videos" in every language (existing "画像" / "動画" folders are left as they are), and recordings are now named "Pinshot Recording <date> <time>".
+Internal cleanup of how the interface text (English and Japanese) is handled. Nothing changes in how Pinshot looks or works.
 ]]></description>
-            <enclosure url="https://github.com/nexy-apps/pinshot/releases/download/v0.3.1-beta.1/Pinshot-0.3.1-beta.1.zip" length="6049274" type="application/octet-stream" sparkle:edSignature="NxAAwGsAgaSY7vAXvNX7sjmXZXb01/2V7fAAsgPN9xJxhBGMJpHvw8UA4sNfu8/cLVa8nz2V/ljP3Rn/whTgDA=="/>
+            <enclosure url="https://github.com/nexy-apps/pinshot/releases/download/v0.3.2-beta.1/Pinshot-0.3.2-beta.1.zip" length="6050642" type="application/octet-stream" sparkle:edSignature="WXrkH/FYyatWkYBzme085RESXzI0LEl/b/tV+FdLaqkR9hcpzdbJsHHcmotlpCkbTRi0xbSgz8TIphf9OJH4BA=="/>
         </item>
     </channel>
 </rss>
