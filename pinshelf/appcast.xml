@@ -3,24 +3,24 @@
     <channel>
         <title>Pinshelf</title>
         <item>
-            <title>0.1.7</title>
-            <pubDate>Sun, 29 Nov 2026 14:57:10 +0900</pubDate>
+            <title>0.1.8</title>
+            <pubDate>Sun, 29 Nov 2026 15:22:15 +0900</pubDate>
             <link>https://github.com/nexy-apps/pinshelf</link>
-            <sparkle:version>8</sparkle:version>
-            <sparkle:shortVersionString>0.1.7</sparkle:shortVersionString>
+            <sparkle:version>9</sparkle:version>
+            <sparkle:shortVersionString>0.1.8</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[## この版の主な変更（0.1.6-beta.1 から）
+            <description sparkle:format="markdown"><![CDATA[## この版の主な変更（0.1.7-beta.1 から）
 
 
-0.1.0〜0.1.6 を入れている場合は、アプリの中から更新できます（メニューバーのアイコン →「アップデートを確認…」。自動でも確かめます）。棚の中身と設定は、そのまま残ります。
+0.1.0〜0.1.7 を入れている場合は、アプリの中から更新できます（メニューバーのアイコン →「アップデートを確認…」。自動でも確かめます）。棚の中身と設定は、そのまま残ります。
 
-### 直したこと
+### 変えたこと
 
-- 「不具合の報告・改善の依頼…」のフォームを閉じて開き直したときに、前の赤い字や「送れませんでした」などの知らせが残っていたのを直しました（書きかけと画像は、これまでどおり残ります）
+- 「不具合の報告・改善の依頼…」のフォームを、開くたびに、いまマウスのある画面の真ん中に出すようにしました（前に使った別の画面に出ないように）。ウインドウの大きさは覚えていて、アプリを終えても残ります
 
-**English:** Fixed an issue where error messages (such as highlighted fields or "could not send") remained after closing and reopening the bug report / feature request form. Your draft and images are still kept. If you have 0.1.0–0.1.6, you can update from the menu bar ("アップデートを確認…"); shelves and settings are kept.
+**English:** The bug report / feature request form now opens in the center of the screen where your mouse is, instead of on a screen you used before. The window size you set is remembered, even after quitting the app. If you have 0.1.0–0.1.7, you can update from the menu bar ("アップデートを確認…"); shelves and settings are kept.
 ]]></description>
-            <enclosure url="https://github.com/nexy-apps/pinshelf/releases/download/v0.1.7-beta.1/Pinshelf-0.1.7-beta.1.zip" length="3566984" type="application/octet-stream" sparkle:edSignature="dksrVkiN2B7QdLhez3d1SpmBSZMWAI4Dx3Of7gWobdzp1K3DWn2b8K2lIXxDxL7XFkEvVUoypV6oWg8PYBySDQ=="/>
+            <enclosure url="https://github.com/nexy-apps/pinshelf/releases/download/v0.1.8-beta.1/Pinshelf-0.1.8-beta.1.zip" length="3571985" type="application/octet-stream" sparkle:edSignature="P/wGPzsGN35AAhWqOIeolKDEdcRMxKAm2F4T2H1dirOvigLEWUPBl1bXXkhAC7lCh+tLqdwam+6jCTKWTX2EAA=="/>
         </item>
     </channel>
 </rss>
