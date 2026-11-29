@@ -3,21 +3,35 @@
     <channel>
         <title>Pinstage</title>
         <item>
-            <title>0.2.6</title>
-            <pubDate>Sun, 29 Nov 2026 15:22:15 +0900</pubDate>
+            <title>0.3.0</title>
+            <pubDate>Mon, 30 Nov 2026 03:44:37 +0900</pubDate>
             <link>https://github.com/nexy-apps/pinstage</link>
-            <sparkle:version>8</sparkle:version>
-            <sparkle:shortVersionString>0.2.6</sparkle:shortVersionString>
+            <sparkle:version>9</sparkle:version>
+            <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[## この版の変更（0.2.6）
+            <description xml:lang="ja" sparkle:format="markdown"><![CDATA[## この版の変更（0.3.0）
 
 
-- **「不具合の報告・改善の依頼…」のフォームを、開くたびにいまの画面の真ん中に出すようにしました。** メニューバーから開いたときに、前に使った別のディスプレイに出ることがなくなります。すでに開いているときは、動かさずに前に出します
-- **フォームの大きさを覚えるようにしました。** 大きさを変えると、Pinstage を終えても Mac を再起動しても、その大きさで開きます
+### 新しいこと
 
-**English:** The bug report / feature request form now opens centered on the screen you are using (it no longer appears on a different display), and it remembers the size you set, even after quitting Pinstage or restarting your Mac.
+- **英語の画面で使えるようにしました。** Mac のいちばん上の言語が日本語なら日本語、それ以外なら英語で出ます。メニュー・設定・ウインドウバー・ウインドウスイッチャー・検索・編集画面のほか、不具合の報告・改善の依頼のフォームと、「ショートカット」アプリの操作も英語になります
+- **設定で画面の言語を選べるようにしました。** 設定の「一般」→「言語」で、「自動」「日本語」「English」から選べます。変えると、選んだ言語で「開き直す」の案内が出て、押すとその言語で開き直します（ウインドウバー・グループ・ウインドウの並び順はそのまま残ります）
+
+### 変えたこと
+
+- **名前を入れずに保存したグループ・型の仮の名前を、画面の言語に合わせるようにしました。** 英語の画面では「Group 1」「My Layout 1」のようになります。すでに付いている名前は、そのまま残ります
+
+### 直したこと
+
+- **アイコンの並びのウインドウバーで、タイルの間が大きく空いたり、同じアプリのまとまりの枠が途中で欠けたりすることがあったのを直しました。** ウインドウを開け閉めしたり、並べ替えたりしたあとに起きていました
+- **ソースからビルドするときの `make stop` の知らせで、pid が文字化けしていたのを直しました。**
+
 ]]></description>
-            <enclosure url="https://github.com/nexy-apps/pinstage/releases/download/v0.2.6-beta.1/Pinstage-0.2.6-beta.1.zip" length="5409356" type="application/octet-stream" sparkle:edSignature="abEMtlY45KSvHgpQL/9qluzqQOR8jrou/8WBRgR6FUIorEVZfNOjhR8E1EeYyIhq0+SDgS2CY7ywV/2iX2jDAw=="/>
+            <description xml:lang="en" sparkle:format="markdown"><![CDATA[## What’s New in 0.3.0
+
+Pinstage is now available in English. It uses Japanese if your Mac's primary language is Japanese, and English otherwise — including the bug report / feature request form and the Shortcuts app actions. You can also choose the language in Settings > General > Language; click "Reopen" to switch (your Window Bar, groups, and window order are kept). Groups and layouts saved without a name are now named in the interface language ("Group 1", "My Layout 1"); existing names are kept. Fixed large gaps and broken outlines that could appear in the Window Bar's icon grid after opening, closing, or reordering windows.
+]]></description>
+            <enclosure url="https://github.com/nexy-apps/pinstage/releases/download/v0.3.0-beta.1/Pinstage-0.3.0-beta.1.zip" length="5530431" type="application/octet-stream" sparkle:edSignature="QUW7M8kpLkdJDRJL1Tt2VHw7MZ9flQq05F2jlNUBG5vi/9o4Nfg3sgH6LJIw6PpgT6NjqUAbTzpSDw0tkEDJBA=="/>
         </item>
     </channel>
 </rss>
