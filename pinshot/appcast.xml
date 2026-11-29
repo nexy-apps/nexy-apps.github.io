@@ -3,24 +3,25 @@
     <channel>
         <title>Pinshot</title>
         <item>
-            <title>0.2.5</title>
-            <pubDate>Sun, 29 Nov 2026 14:58:14 +0900</pubDate>
+            <title>0.2.6</title>
+            <pubDate>Sun, 29 Nov 2026 15:22:26 +0900</pubDate>
             <link>https://github.com/nexy-apps/pinshot</link>
-            <sparkle:version>9</sparkle:version>
-            <sparkle:shortVersionString>0.2.5</sparkle:shortVersionString>
+            <sparkle:version>10</sparkle:version>
+            <sparkle:shortVersionString>0.2.6</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[## この版の主な変更（0.2.4-beta.1 から）
+            <description sparkle:format="markdown"><![CDATA[## この版の主な変更（0.2.5-beta.1 から）
 
 
 0.1.x・0.2.x を入れている場合は、アプリの中から更新できます（メニューバーのアイコン →「アップデートを確認…」。自動でも確かめます）。画面収録などの許可は、取り直さずにそのまま使えます。
 
-### 直したこと
+### 変わったこと
 
-- 「不具合の報告・改善の依頼…」のフォームを閉じて開き直したとき、前に出ていた知らせ（項目の赤い字・「赤い字の項目を直してから送ってください。」・送れなかったときの知らせ・画像の知らせ）が残っていたのを直しました。書きかけと添えた画像は、これまでどおりアプリを終えるまで残ります
+- 「不具合の報告・改善の依頼…」のフォームを、開くたびに、いまマウスのある画面の真ん中に出すようにしました。画面を 2 枚以上つないでいるとき、前に使った別の画面に出ることがなくなります。すでに開いているときは、動かさずに前に出します
+- フォームの大きさは覚えておき、アプリを終えても次に開いたときに同じ大きさで出します
 
-**English:** Fixed the bug report / feature request form (「不具合の報告・改善の依頼…」) still showing old messages (red field errors, send errors, image notices) after closing and reopening it. Your draft and attached images are still kept until you quit the app. If you have 0.1.x or 0.2.x, you can update from the menu bar ("アップデートを確認…"); permissions such as Screen Recording are kept.
+**English:** The bug report / feature request form (「不具合の報告・改善の依頼…」) now opens in the center of the screen where your mouse is, instead of on a display you used before. If it's already open, it's simply brought to the front. Its size is remembered, even after quitting the app. If you have 0.1.x or 0.2.x, you can update from the menu bar ("アップデートを確認…"); permissions such as Screen Recording are kept.
 ]]></description>
-            <enclosure url="https://github.com/nexy-apps/pinshot/releases/download/v0.2.5-beta.1/Pinshot-0.2.5-beta.1.zip" length="5877416" type="application/octet-stream" sparkle:edSignature="qMQOtW76pnKvZPCaSx4zqhNnNHTfU3MV4ee6gnEWQgOjd0olNbP3pJKTTKbEWXn8aRdby23nVntfLN56WlK2Bg=="/>
+            <enclosure url="https://github.com/nexy-apps/pinshot/releases/download/v0.2.6-beta.1/Pinshot-0.2.6-beta.1.zip" length="5883543" type="application/octet-stream" sparkle:edSignature="+lzeBiIwQ96PAA4Oeb8k14pDDGAb7GpuSN0jYa8pQs5fhkD4+854dDEIHBLdewSUyNo3FIBsEb10mYkaFD21Cg=="/>
         </item>
     </channel>
 </rss>
