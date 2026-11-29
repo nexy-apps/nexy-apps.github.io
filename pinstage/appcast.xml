@@ -3,20 +3,21 @@
     <channel>
         <title>Pinstage</title>
         <item>
-            <title>0.2.5</title>
-            <pubDate>Sun, 29 Nov 2026 14:58:38 +0900</pubDate>
+            <title>0.2.6</title>
+            <pubDate>Sun, 29 Nov 2026 15:22:15 +0900</pubDate>
             <link>https://github.com/nexy-apps/pinstage</link>
-            <sparkle:version>7</sparkle:version>
-            <sparkle:shortVersionString>0.2.5</sparkle:shortVersionString>
+            <sparkle:version>8</sparkle:version>
+            <sparkle:shortVersionString>0.2.6</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[## この版の変更（0.2.5）
+            <description sparkle:format="markdown"><![CDATA[## この版の変更（0.2.6）
 
 
-- **「不具合の報告・改善の依頼…」のフォームを閉じて開き直したときに、前の知らせが残らないようにしました。** 赤い字（直してほしい項目）や「送れませんでした」などの知らせは、ウインドウを閉じると消えます。書きかけと画像は、これまでどおり Pinstage を終えるまで残ります
+- **「不具合の報告・改善の依頼…」のフォームを、開くたびにいまの画面の真ん中に出すようにしました。** メニューバーから開いたときに、前に使った別のディスプレイに出ることがなくなります。すでに開いているときは、動かさずに前に出します
+- **フォームの大きさを覚えるようにしました。** 大きさを変えると、Pinstage を終えても Mac を再起動しても、その大きさで開きます
 
-**English:** When you close and reopen the bug report / feature request form, earlier messages (fields to fix, "could not send", etc.) no longer remain. Your draft and images are still kept until you quit Pinstage.
+**English:** The bug report / feature request form now opens centered on the screen you are using (it no longer appears on a different display), and it remembers the size you set, even after quitting Pinstage or restarting your Mac.
 ]]></description>
-            <enclosure url="https://github.com/nexy-apps/pinstage/releases/download/v0.2.5-beta.1/Pinstage-0.2.5-beta.1.zip" length="5403795" type="application/octet-stream" sparkle:edSignature="o3Lo68RZwC+RGUZ+ibXrxdaQ4GiJSdi1MH+sqH1Z/LO3Obz8CnQbp11jyoIKsU+03NXUd7GbOtjPYtvUOpZNDw=="/>
+            <enclosure url="https://github.com/nexy-apps/pinstage/releases/download/v0.2.6-beta.1/Pinstage-0.2.6-beta.1.zip" length="5409356" type="application/octet-stream" sparkle:edSignature="abEMtlY45KSvHgpQL/9qluzqQOR8jrou/8WBRgR6FUIorEVZfNOjhR8E1EeYyIhq0+SDgS2CY7ywV/2iX2jDAw=="/>
         </item>
     </channel>
 </rss>
