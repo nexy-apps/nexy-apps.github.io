@@ -3,25 +3,32 @@
     <channel>
         <title>Pinshot</title>
         <item>
-            <title>0.2.6</title>
-            <pubDate>Sun, 29 Nov 2026 15:22:26 +0900</pubDate>
+            <title>0.3.1</title>
+            <pubDate>Mon, 30 Nov 2026 03:15:13 +0900</pubDate>
             <link>https://github.com/nexy-apps/pinshot</link>
-            <sparkle:version>10</sparkle:version>
-            <sparkle:shortVersionString>0.2.6</sparkle:shortVersionString>
+            <sparkle:version>11</sparkle:version>
+            <sparkle:shortVersionString>0.3.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[## この版の主な変更（0.2.5-beta.1 から）
+            <description xml:lang="ja" sparkle:format="markdown"><![CDATA[## この版の変更（0.3.1）
 
 
-0.1.x・0.2.x を入れている場合は、アプリの中から更新できます（メニューバーのアイコン →「アップデートを確認…」。自動でも確かめます）。画面収録などの許可は、取り直さずにそのまま使えます。
+### 新しいこと
 
-### 変わったこと
+- **英語の画面で使えるようにしました。** Mac のいちばん上の言語が日本語なら日本語、それ以外なら英語で出ます。メニュー・設定・範囲を選ぶ画面・浮かせた画像の操作バーと編集のツールバー・履歴のほか、不具合の報告・改善の依頼のフォームも英語になります
+- **設定で画面の言語を選べるようにしました。** 設定の「一般」→「言語」で、「自動」「日本語」「English」から選べます。変えたら「開き直す」を押すと、その言語で開き直します（浮かせていた画像は、そのまま戻ります）
 
-- 「不具合の報告・改善の依頼…」のフォームを、開くたびに、いまマウスのある画面の真ん中に出すようにしました。画面を 2 枚以上つないでいるとき、前に使った別の画面に出ることがなくなります。すでに開いているときは、動かさずに前に出します
-- フォームの大きさは覚えておき、アプリを終えても次に開いたときに同じ大きさで出します
+### 変えたこと
 
-**English:** The bug report / feature request form (「不具合の報告・改善の依頼…」) now opens in the center of the screen where your mouse is, instead of on a display you used before. If it's already open, it's simply brought to the front. Its size is remembered, even after quitting the app. If you have 0.1.x or 0.2.x, you can update from the menu bar ("アップデートを確認…"); permissions such as Screen Recording are kept.
+- **保存先を種類ごとに分けるときのフォルダの名前を、「Images」「GIF」「Videos」にしました。** 画面の言語によらず、この名前です。前の版で作られた「画像」「動画」のフォルダは、そのまま残りますが、これからは使いません
+- **録画のファイル名を「Pinshot Recording 日付 時刻」にしました。** 画面の言語によらず、この名前です。前の版で録ったファイルの名前は変わりません
+- **画面収録を許可したあとの「Pinshot を再起動」で、前の Pinshot が終わるのを待ってから開き直すようにしました。** 浮かせていた画像を保存し終えてから、新しい Pinshot が動き始めます
+
 ]]></description>
-            <enclosure url="https://github.com/nexy-apps/pinshot/releases/download/v0.2.6-beta.1/Pinshot-0.2.6-beta.1.zip" length="5883543" type="application/octet-stream" sparkle:edSignature="+lzeBiIwQ96PAA4Oeb8k14pDDGAb7GpuSN0jYa8pQs5fhkD4+854dDEIHBLdewSUyNo3FIBsEb10mYkaFD21Cg=="/>
+            <description xml:lang="en" sparkle:format="markdown"><![CDATA[## What’s New in 0.3.1
+
+Pinshot is now available in English. It uses Japanese if your Mac's primary language is Japanese, and English otherwise — including the bug report / feature request form. You can also choose the language in Settings > General > Language; click "Reopen" to switch (your pinned images are kept). When saving into separate folders by type, the folders are now named "Images", "GIF", and "Videos" in every language (existing "画像" / "動画" folders are left as they are), and recordings are now named "Pinshot Recording <date> <time>".
+]]></description>
+            <enclosure url="https://github.com/nexy-apps/pinshot/releases/download/v0.3.1-beta.1/Pinshot-0.3.1-beta.1.zip" length="6049274" type="application/octet-stream" sparkle:edSignature="NxAAwGsAgaSY7vAXvNX7sjmXZXb01/2V7fAAsgPN9xJxhBGMJpHvw8UA4sNfu8/cLVa8nz2V/ljP3Rn/whTgDA=="/>
         </item>
     </channel>
 </rss>
