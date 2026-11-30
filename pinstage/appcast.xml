@@ -3,30 +3,25 @@
     <channel>
         <title>Pinstage</title>
         <item>
-            <title>0.4.2</title>
-            <pubDate>Mon, 30 Nov 2026 22:43:35 +0900</pubDate>
+            <title>0.4.3</title>
+            <pubDate>Mon, 30 Nov 2026 22:58:54 +0900</pubDate>
             <link>https://github.com/nexy-apps/pinstage</link>
-            <sparkle:version>13</sparkle:version>
-            <sparkle:shortVersionString>0.4.2</sparkle:shortVersionString>
+            <sparkle:version>14</sparkle:version>
+            <sparkle:shortVersionString>0.4.3</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description xml:lang="ja" sparkle:format="markdown"><![CDATA[## この版の変更（0.4.2）
+            <description xml:lang="ja" sparkle:format="markdown"><![CDATA[## この版の変更（0.4.3）
 
-
-### 変えたこと
-
-- **ウインドウバーで何個か選んだあと、並べたウインドウの 1 つを使い始めると、そのウインドウだけが選ばれるようにしました。** Finder と同じ動きです。ウインドウは動きません。前は、並べた組み合わせの中のウインドウなら、選択はそのままでした
-- **ウインドウバーの何もない所をクリックすると、複数の選択が解け、いま使っているウインドウだけが選ばれるようにしました。** ⌘ を押しながらのクリックでは解けません
 
 ### 直したこと
 
-- **ダブルクリックで広げたウインドウが、ほかのウインドウを出して戻ってくると、広げた状態ではなくなっていたのを直しました。** もう一度ダブルクリックするまで、そのウインドウだけを出すとステージいっぱいに広がります。⌘＋クリックなどでほかのウインドウと一緒に並べたときは、広げた状態が終わります
+- **ウインドウバーでダブルクリックを続けると、広げる・戻すが余計に切り替わっていたのを直しました。** ダブルクリックを 2 回続けると、広がってから元の大きさに戻ります。前は、広がる・戻る・また広がる、と 3 回切り替わっていました
 
 ]]></description>
-            <description xml:lang="en" sparkle:format="markdown"><![CDATA[## What’s New in 0.4.2
+            <description xml:lang="en" sparkle:format="markdown"><![CDATA[## What’s New in 0.4.3
 
-In the Window Bar, when you start using one of several arranged windows, only that window is now selected, just like in Finder (the windows don't move). Clicking an empty area of the Window Bar now also clears a multiple selection and selects only the window you're using (⌘-click doesn't). Fixed: a window you double-clicked to fill the Stage lost that state after you showed another window and came back. It now stays filled whenever it's shown alone until you double-click it again; arranging it together with other windows ends it.
+Fixed: double-clicking a window in the Window Bar twice in a row toggled filling the Stage three times. It now fills the Stage and then restores the original size, as expected.
 ]]></description>
-            <enclosure url="https://github.com/nexy-apps/pinstage/releases/download/v0.4.2-beta.1/Pinstage-0.4.2-beta.1.zip" length="5701859" type="application/octet-stream" sparkle:edSignature="Dai8ezJzwVV88r2pjnER8tgdU0wqqpH25/fl2gJH7rVRbrc8Vt2pfJRBunA0nngdvGKiH6BBxyE/v4csyhY5BQ=="/>
+            <enclosure url="https://github.com/nexy-apps/pinstage/releases/download/v0.4.3-beta.1/Pinstage-0.4.3-beta.1.zip" length="5703475" type="application/octet-stream" sparkle:edSignature="V3vP9S9xj0613Shua4rD9RlnGV5Zl2MKrfoJ0AnNBWkKL8Wc1ZROvQZ+b+zwgYHepsbMUL58tM0O/4NWoD+JBQ=="/>
         </item>
     </channel>
 </rss>
