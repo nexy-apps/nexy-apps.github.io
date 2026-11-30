@@ -3,25 +3,31 @@
     <channel>
         <title>Pinshelf</title>
         <item>
-            <title>0.2.2</title>
-            <pubDate>Mon, 30 Nov 2026 03:36:16 +0900</pubDate>
+            <title>0.3.0</title>
+            <pubDate>Mon, 30 Nov 2026 20:52:35 +0900</pubDate>
             <link>https://github.com/nexy-apps/pinshelf</link>
-            <sparkle:version>12</sparkle:version>
-            <sparkle:shortVersionString>0.2.2</sparkle:shortVersionString>
+            <sparkle:version>13</sparkle:version>
+            <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description xml:lang="ja" sparkle:format="markdown"><![CDATA[## この版の変更（0.2.2）
+            <description xml:lang="ja" sparkle:format="markdown"><![CDATA[## この版の変更（0.3.0）
 
 
-### 直したこと
+### 新しいこと
 
-- **ソースからビルドするときの `make stop` の知らせで、pid が文字化けしていたのを直しました。** 「Pinshelf Dev を終了します（pid 123。…）」のように、止めたアプリの pid が正しく出ます。アプリの動きは 0.2.1 と同じです
+- **棚にひとことメモを付けられるようにしました。** 棚の … メニューの「メモを書く…」で、見出しの下に 1 行のメモ（「金曜までに送る」など）を付けられます。お気に入り一覧とメニューバーにも出ます。メモをダブルクリックすると書き直せます
+- **棚を自動で片付けられるようにしました。** 棚の … メニューの「自動で片付ける」で、今日の終わり・3 日後・1 週間後を選ぶと、その時間に、ロックしていないものを棚から外します。見出しの下に「あと 5 時間で片付け」のように残りが出ます。ファイルそのものは消さず、⌘Z と「最近閉じた棚」から戻せます
+- **右クリックの「サービス」から棚に入れられるようにしました。** Finder などで右クリック →「サービス」→「Pinshelf の棚に入れる…」を選ぶと、入れる棚を一覧から選べます（棚がまだなければ、新しい棚に入ります）。「Pinshelf の新しい棚に入れる」もあります。項目が出ないときは、システム設定の「キーボード」→「キーボードショートカット…」→「サービス」でオンにしてください
+
+### 変えたこと
+
+- **見出しの名前をダブルクリックしても、名前を変えられるようにしました。** 名前やメモを打っている途中でほかの場所を押したときも、打ったところまでで決まります（日本語を変換している途中なら、見えている文字のまま決まります。esc で取り消せます）
 
 ]]></description>
-            <description xml:lang="en" sparkle:format="markdown"><![CDATA[## What’s New in 0.2.2
+            <description xml:lang="en" sparkle:format="markdown"><![CDATA[## What’s New in 0.3.0
 
-Fixed garbled text in the `make stop` message when building from source (the process ID now appears correctly). The app itself works the same as 0.2.1.
+Added shelf notes, Auto Clear (unlocked items are removed from a shelf at the time you choose), and Services menu items that add files, text, or links to a shelf you pick. You can now double-click a shelf's name to rename it, and clicking elsewhere while typing keeps what you typed.
 ]]></description>
-            <enclosure url="https://github.com/nexy-apps/pinshelf/releases/download/v0.2.2-beta.1/Pinshelf-0.2.2-beta.1.zip" length="3661645" type="application/octet-stream" sparkle:edSignature="wYgZD6XvMhceW69TREdvPlAhIIh5gDgT4Di5Dqpt/Xz+o1UR6b1FcLUTznvjQmNJABe2hssEA6wzBkqFTBFFCw=="/>
+            <enclosure url="https://github.com/nexy-apps/pinshelf/releases/download/v0.3.0-beta.1/Pinshelf-0.3.0-beta.1.zip" length="3803280" type="application/octet-stream" sparkle:edSignature="4tF/jaHbeqvb3aAIjqpzszHHXQvSklpw0XEfV7sW8qmEErqcx94RbGr2xG/1rGSLZJTkhLLvC6h/ejs9DETLCg=="/>
         </item>
     </channel>
 </rss>
