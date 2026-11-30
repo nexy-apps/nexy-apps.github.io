@@ -3,25 +3,25 @@
     <channel>
         <title>Pinshot</title>
         <item>
-            <title>0.3.2</title>
-            <pubDate>Mon, 30 Nov 2026 03:37:17 +0900</pubDate>
+            <title>0.3.3</title>
+            <pubDate>Mon, 30 Nov 2026 12:38:36 +0900</pubDate>
             <link>https://github.com/nexy-apps/pinshot</link>
-            <sparkle:version>12</sparkle:version>
-            <sparkle:shortVersionString>0.3.2</sparkle:shortVersionString>
+            <sparkle:version>13</sparkle:version>
+            <sparkle:shortVersionString>0.3.3</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description xml:lang="ja" sparkle:format="markdown"><![CDATA[## この版の変更（0.3.2）
+            <description xml:lang="ja" sparkle:format="markdown"><![CDATA[## この版の変更（0.3.3）
 
 
-### 変えたこと
+### 直したこと
 
-- **画面の言葉（日本語と英語）を扱う中の作りを整えました。** 見た目や使い方は変わりません
+- **画像を 2 枚以上浮かせているとき、マウスを乗せただけで後ろの画像が前に出てこないようにしました。** 重なりの順番は、画像を押したときだけ変わります。後ろの画像の閉じるボタンや操作バーを押したときも、その画像が前に出ます
 
 ]]></description>
-            <description xml:lang="en" sparkle:format="markdown"><![CDATA[## What’s New in 0.3.2
+            <description xml:lang="en" sparkle:format="markdown"><![CDATA[## What’s New in 0.3.3
 
-Internal cleanup of how the interface text (English and Japanese) is handled. Nothing changes in how Pinshot looks or works.
+When you have two or more pinned images, hovering over one no longer brings it to the front. The stacking order now changes only when you click an image (or its close button or action bar).
 ]]></description>
-            <enclosure url="https://github.com/nexy-apps/pinshot/releases/download/v0.3.2-beta.1/Pinshot-0.3.2-beta.1.zip" length="6050642" type="application/octet-stream" sparkle:edSignature="WXrkH/FYyatWkYBzme085RESXzI0LEl/b/tV+FdLaqkR9hcpzdbJsHHcmotlpCkbTRi0xbSgz8TIphf9OJH4BA=="/>
+            <enclosure url="https://github.com/nexy-apps/pinshot/releases/download/v0.3.3-beta.1/Pinshot-0.3.3-beta.1.zip" length="6052094" type="application/octet-stream" sparkle:edSignature="KnZTblu2HrVL5ciNnph57xo+NlRbLJGD5HvowfnEf2qY70Xf062OYy4pQZIT74D4HjOcAIqrTSN3qs/a13RQBw=="/>
         </item>
     </channel>
 </rss>
