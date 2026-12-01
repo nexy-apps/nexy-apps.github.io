@@ -3,25 +3,26 @@
     <channel>
         <title>Pinstage</title>
         <item>
-            <title>0.4.3</title>
-            <pubDate>Mon, 30 Nov 2026 22:58:54 +0900</pubDate>
+            <title>0.4.4</title>
+            <pubDate>Tue, 01 Dec 2026 15:22:08 +0900</pubDate>
             <link>https://github.com/nexy-apps/pinstage</link>
-            <sparkle:version>14</sparkle:version>
-            <sparkle:shortVersionString>0.4.3</sparkle:shortVersionString>
+            <sparkle:version>15</sparkle:version>
+            <sparkle:shortVersionString>0.4.4</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description xml:lang="ja" sparkle:format="markdown"><![CDATA[## この版の変更（0.4.3）
+            <description xml:lang="ja" sparkle:format="markdown"><![CDATA[## この版の変更（0.4.4）
 
 
 ### 直したこと
 
-- **ウインドウバーでダブルクリックを続けると、広げる・戻すが余計に切り替わっていたのを直しました。** ダブルクリックを 2 回続けると、広がってから元の大きさに戻ります。前は、広がる・戻る・また広がる、と 3 回切り替わっていました
+- **「すべてのデスクトップ」に割り当てたアプリで、ウインドウは 1 つなのに、ウインドウバーのアイコンが 2 つ、3 つと増えていくことがあったのを直しました。** 同じウインドウを何度も並べないようにしました。アプリが作ったまま隠しているだけのウインドウも拾いません
+- **「すべてのデスクトップ」に割り当てたアプリのウインドウを最小化すると、ウインドウバーの行が出たり消えたりすることがあったのを直しました。** 最小化している間も、行は薄くなって残ります
 
 ]]></description>
-            <description xml:lang="en" sparkle:format="markdown"><![CDATA[## What’s New in 0.4.3
+            <description xml:lang="en" sparkle:format="markdown"><![CDATA[## What’s New in 0.4.4
 
-Fixed: double-clicking a window in the Window Bar twice in a row toggled filling the Stage three times. It now fills the Stage and then restores the original size, as expected.
+Fixed: for an app assigned to All Desktops, the Window Bar could show the same window more and more times. Each window now appears once, and windows the app keeps hidden are no longer picked up. Also fixed: minimizing a window of such an app could make its row flicker in and out; it now stays, dimmed.
 ]]></description>
-            <enclosure url="https://github.com/nexy-apps/pinstage/releases/download/v0.4.3-beta.1/Pinstage-0.4.3-beta.1.zip" length="5703475" type="application/octet-stream" sparkle:edSignature="V3vP9S9xj0613Shua4rD9RlnGV5Zl2MKrfoJ0AnNBWkKL8Wc1ZROvQZ+b+zwgYHepsbMUL58tM0O/4NWoD+JBQ=="/>
+            <enclosure url="https://github.com/nexy-apps/pinstage/releases/download/v0.4.4-beta.1/Pinstage-0.4.4-beta.1.zip" length="5716103" type="application/octet-stream" sparkle:edSignature="+FyhLm01xIYLu0AEf6yxxYJcZkzKvyd8RW+xjxQcqfLUItyH9l8X9j2BtydUQH9ZxnYCtEXxpePO8dc6sp+oAA=="/>
         </item>
     </channel>
 </rss>
