@@ -3,31 +3,33 @@
     <channel>
         <title>Pinshelf</title>
         <item>
-            <title>0.3.0</title>
-            <pubDate>Mon, 30 Nov 2026 20:52:35 +0900</pubDate>
+            <title>0.3.1</title>
+            <pubDate>Tue, 08 Dec 2026 21:31:17 +0900</pubDate>
             <link>https://github.com/nexy-apps/pinshelf</link>
-            <sparkle:version>13</sparkle:version>
-            <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
+            <sparkle:version>14</sparkle:version>
+            <sparkle:shortVersionString>0.3.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description xml:lang="ja" sparkle:format="markdown"><![CDATA[## この版の変更（0.3.0）
+            <description xml:lang="ja" sparkle:format="markdown"><![CDATA[## この版の変更（0.3.1）
 
-
-### 新しいこと
-
-- **棚にひとことメモを付けられるようにしました。** 棚の … メニューの「メモを書く…」で、見出しの下に 1 行のメモ（「金曜までに送る」など）を付けられます。お気に入り一覧とメニューバーにも出ます。メモをダブルクリックすると書き直せます
-- **棚を自動で片付けられるようにしました。** 棚の … メニューの「自動で片付ける」で、今日の終わり・3 日後・1 週間後を選ぶと、その時間に、ロックしていないものを棚から外します。見出しの下に「あと 5 時間で片付け」のように残りが出ます。ファイルそのものは消さず、⌘Z と「最近閉じた棚」から戻せます
-- **右クリックの「サービス」から棚に入れられるようにしました。** Finder などで右クリック →「サービス」→「Pinshelf の棚に入れる…」を選ぶと、入れる棚を一覧から選べます（棚がまだなければ、新しい棚に入ります）。「Pinshelf の新しい棚に入れる」もあります。項目が出ないときは、システム設定の「キーボード」→「キーボードショートカット…」→「サービス」でオンにしてください
 
 ### 変えたこと
 
-- **見出しの名前をダブルクリックしても、名前を変えられるようにしました。** 名前やメモを打っている途中でほかの場所を押したときも、打ったところまでで決まります（日本語を変換している途中なら、見えている文字のまま決まります。esc で取り消せます）
+- **設定画面やメニューの言葉づかいと英語表示を整えました。** 自動片付けのアイコンを時計のマークにそろえ、「ポインタ」「お気に入りから外す」「アップデート」などの表現と英語訳を統一しました
+
+### 直したこと
+
+- **画面の端にしまった棚が空になったときに、自動でたたまないことがあったのを直しました。** 浮いた棚を画面の端へしまったあと、中身をすべて取り出してポインタを離すと、設定どおりに帯へたたむ（または閉じる）ようになります
+- **棚の右クリックメニューの「貼り付け」の状態が古いままになるのを直しました。** 棚を開いたときや右クリックしたときにクリップボードを確かめ直し、貼り付けられるかどうかを正しく反映します
+- **起動した直後に右クリックの「サービス」が反応しないことがあったのを直しました。** 起動時にすぐ受け口を登録するようにしました
+- **ドラッグ中に修飾キーで棚を出すとき、ほかのキーと同時押ししていたときの誤反応を直しました。** ドラッグを始めた時点でほかの修飾キーと一緒に押していた場合は、いったん離して押し直したときに棚が出るようになります
+- **メニューバー周りや更新確認の細かい不具合を直しました。** 棚からメニューバーのアイコンへ自分の棚の中身を落としたときの挙動や、更新の確認ウィンドウの切り替わり・内部の待機処理を整えました
 
 ]]></description>
-            <description xml:lang="en" sparkle:format="markdown"><![CDATA[## What’s New in 0.3.0
+            <description xml:lang="en" sparkle:format="markdown"><![CDATA[## What’s New in 0.3.1
 
-Added shelf notes, Auto Clear (unlocked items are removed from a shelf at the time you choose), and Services menu items that add files, text, or links to a shelf you pick. You can now double-click a shelf's name to rename it, and clicking elsewhere while typing keeps what you typed.
+Polished labels, tooltips, and English translations, and updated the Auto Clear badge icon to a clock. Fixed an issue where docked shelves stayed open after being emptied, refreshed the Paste menu item state to match the clipboard, registered the Services menu handler immediately on launch, fixed modifier-key triggering when other keys were held at drag start, and improved menu bar drop handling and update-check reliability.
 ]]></description>
-            <enclosure url="https://github.com/nexy-apps/pinshelf/releases/download/v0.3.0-beta.1/Pinshelf-0.3.0-beta.1.zip" length="3803280" type="application/octet-stream" sparkle:edSignature="4tF/jaHbeqvb3aAIjqpzszHHXQvSklpw0XEfV7sW8qmEErqcx94RbGr2xG/1rGSLZJTkhLLvC6h/ejs9DETLCg=="/>
+            <enclosure url="https://github.com/nexy-apps/pinshelf/releases/download/v0.3.1-beta.1/Pinshelf-0.3.1-beta.1.zip" length="3800233" type="application/octet-stream" sparkle:edSignature="oh/TCZHxjQC9xOcNb00d+CHSZBkhpxQsYEB+jjCJvVYAd2pxGJpZLLVU+2SInF0KEoWh+ML8OZTuhKgNaq1fCA=="/>
         </item>
     </channel>
 </rss>
