@@ -3,33 +3,28 @@
     <channel>
         <title>Pinstage</title>
         <item>
-            <title>0.5.0</title>
-            <pubDate>Thu, 03 Dec 2026 15:44:04 +0900</pubDate>
+            <title>0.5.1</title>
+            <pubDate>Wed, 09 Dec 2026 15:40:47 +0900</pubDate>
             <link>https://github.com/nexy-apps/pinstage</link>
-            <sparkle:version>16</sparkle:version>
-            <sparkle:shortVersionString>0.5.0</sparkle:shortVersionString>
+            <sparkle:version>17</sparkle:version>
+            <sparkle:shortVersionString>0.5.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description xml:lang="ja" sparkle:format="markdown"><![CDATA[## この版の変更（0.5.0）
+            <description xml:lang="ja" sparkle:format="markdown"><![CDATA[## この版の変更（0.5.1）
 
-
-### 新しいこと
-
-- **デスクトップで使うアプリを「アプリ一覧」として登録し、どのデスクトップでも呼び出せるようにしました。** ウインドウバーのデスクトップのボタンの右クリック →「このデスクトップのアプリ一覧を登録…」で、そのデスクトップのウインドウバーに並ぶアプリを、名前を付けて覚えます。「アプリ一覧を呼び出す」で選ぶと、起動していないアプリは起動し、ほかのデスクトップで開いているアプリは Dock の「割り当て先」を使って連れてきます（そのアプリのウインドウは全部移ります）。一覧にないアプリはそのまま残します
-- **アプリ一覧の画面を足しました。** 右クリックかメニューバーのメニューの「アプリ一覧を開く…」で、登録した一覧をカード（名前と、中身のアプリのアイコン・名前）で並べた画面が開きます。矢印キーと ↩・クリックで呼び出し、カードの右クリックで上書き・名前の変更・削除ができます。右クリックとメニューバーのメニューでも、一覧の名前の下に中身のアプリの名前が出ます
-- **ウインドウスイッチャーにアプリ一覧を並べました。** 各デスクトップの欄のいちばん下に、中身のアプリのアイコンだけの札で並び、押すとそのデスクトップにアプリを揃えます。設定の「ウインドウスイッチャー」→「アプリ一覧を表示」で隠せます
-- **アプリ一覧は、メニューバーのアイコンのメニュー・「ショートカット」アプリ・`pinstage://apps/名前` の URL からも呼び出せます。** ポインタのあるディスプレイの、いま見ているデスクトップに揃えます
-- **揃えられなかったアプリは、理由ごとに分けて知らせます。** Dock で割り当て先を決めてあるアプリ（「すべてのデスクトップ」を含む）は、元の割り当てを変えないよう連れてきません
 
 ### 直したこと
 
-- **ウインドウスイッチャーの幅が狭いとき、上の見出しや下の操作の案内がはみ出し、表示が崩れることがあったのを直しました。** 入りきらないときは、題・確定方法の切り替え・案内の一部を省きます
+- **ウインドウスイッチャーで、グループ名やアプリ一覧の名前だけが合うときも、検索結果を表示します。** グループだけが合うときは Enter でも呼び出せます
+- **× で閉じても隠れるだけのウインドウが、検索やすばやい ⌥Tab の候補に残るのを直しました。** 外したディスプレイのステージの印も、スイッチャーには出なくなります
+- **アプリ一覧でウインドウを連れてくるときは、Dock の割り当てを変える直前に行き先を確かめます。** 待っている間に別のデスクトップに移っていたら、そのアプリの移動を中止します
+- **検索・ウインドウスイッチャー・アプリ一覧の表示や、キーボードでの操作をそろえました。** ウインドウバーなどの操作ボタンに VoiceOver 用の名前も補いました
 
 ]]></description>
-            <description xml:lang="en" sparkle:format="markdown"><![CDATA[## What’s New in 0.5.0
+            <description xml:lang="en" sparkle:format="markdown"><![CDATA[## What’s New in 0.5.1
 
-New: App Sets. Save the apps shown in a desktop's Window Bar as a named set (right-click a desktop button in the Window Bar), then recall it on any desktop: Pinstage launches apps that aren't running and brings apps open on other desktops using the Dock's "Assign To" option. Browse and recall sets in the new App Sets panel, from the menu bar, from the Window Switcher (shown at the bottom of each desktop; can be hidden in Settings), from Shortcuts, or with `pinstage://apps/name`. Apps that couldn't be brought are listed by reason. Fixed: the Window Switcher's header and key hints could overflow and break the layout when the panel was narrow.
+The Window Switcher now shows results that match only a group or App Set name. Windows that merely hide when closed no longer appear in search or interrupt a quick Option-Tab. The switcher no longer marks windows as staged on a disconnected display. App Sets recheck the destination before using the Dock to move windows. Panel appearance, keyboard handling, and VoiceOver labels are more consistent.
 ]]></description>
-            <enclosure url="https://github.com/nexy-apps/pinstage/releases/download/v0.5.0-beta.1/Pinstage-0.5.0-beta.1.zip" length="6006628" type="application/octet-stream" sparkle:edSignature="lru0R8R48+zvjPVpgczk7AkbQhwtdnqMJG/nxlDin8tAKGZqQyYNFY0QOlqUKoS8Ek2BguQgDj+qo2F3xcW+AQ=="/>
+            <enclosure url="https://github.com/nexy-apps/pinstage/releases/download/v0.5.1-beta.1/Pinstage-0.5.1-beta.1.zip" length="6024443" type="application/octet-stream" sparkle:edSignature="9nKKCHYjrVWYy8XwUIsUkcLsvU2l93jPE/WIpAydPHarjVFs/kAMJ+axW2S3nvqy6pnm1T6dqySmVEXNVn0yAQ=="/>
         </item>
     </channel>
 </rss>
