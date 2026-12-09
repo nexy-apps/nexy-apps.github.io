@@ -3,25 +3,31 @@
     <channel>
         <title>Pinshot</title>
         <item>
-            <title>0.3.3</title>
-            <pubDate>Mon, 30 Nov 2026 12:38:36 +0900</pubDate>
+            <title>0.3.4</title>
+            <pubDate>Wed, 09 Dec 2026 15:07:32 +0900</pubDate>
             <link>https://github.com/nexy-apps/pinshot</link>
-            <sparkle:version>13</sparkle:version>
-            <sparkle:shortVersionString>0.3.3</sparkle:shortVersionString>
+            <sparkle:version>14</sparkle:version>
+            <sparkle:shortVersionString>0.3.4</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description xml:lang="ja" sparkle:format="markdown"><![CDATA[## この版の変更（0.3.3）
+            <description xml:lang="ja" sparkle:format="markdown"><![CDATA[## この版の変更（0.3.4）
 
+
+### 変えたこと
+
+- **画面の言葉・英語訳・操作の整合を整えました。** 複数選択したときのボタン表示やメニュー・設定画面の表記ゆれを整え、ショートカット一覧やメニューに特殊キー（Space・矢印・ファンクションキーなど）も表示されるようにしました
+- **アプリ全体の内部設計を整理し、安定性と処理効率を改善しました。** 書き込みがない画像の書き出しや画像エフェクトの無駄な処理を減らし、状態の管理や並行処理の安全性を高めました
 
 ### 直したこと
 
-- **画像を 2 枚以上浮かせているとき、マウスを乗せただけで後ろの画像が前に出てこないようにしました。** 重なりの順番は、画像を押したときだけ変わります。後ろの画像の閉じるボタンや操作バーを押したときも、その画像が前に出ます
+- **文字サイズの手入力や編集操作での不具合を直しました。** 無効な文字（`nan` など）を入れたときの不具合や、`24 pt` のような入力が拒否される問題を修正しました。書き込みの選択時や文字マーカーの行位置変更で意図せずスタイルが変わってしまう不具合も直しています
+- **録画・履歴・文字読み取り・アップロードまわりの競合や細かな不備を直しました。** 文字読み取りの連続実行、複数枚の画像ドラッグ、GIF 作成や履歴の保存・削除、カラーパネルや設定画面の操作で起きやすかった不整合を解消しました
 
 ]]></description>
-            <description xml:lang="en" sparkle:format="markdown"><![CDATA[## What’s New in 0.3.3
+            <description xml:lang="en" sparkle:format="markdown"><![CDATA[## What’s New in 0.3.4
 
-When you have two or more pinned images, hovering over one no longer brings it to the front. The stacking order now changes only when you click an image (or its close button or action bar).
+Fixed edge-case crashes and inconsistencies in font size input, selection/text-marker styling, OCR, recording/GIF handling, history management, and settings UI. Also refined English/Japanese UI wording, special-key shortcut labels, export performance, and internal concurrency safety.
 ]]></description>
-            <enclosure url="https://github.com/nexy-apps/pinshot/releases/download/v0.3.3-beta.1/Pinshot-0.3.3-beta.1.zip" length="6052094" type="application/octet-stream" sparkle:edSignature="KnZTblu2HrVL5ciNnph57xo+NlRbLJGD5HvowfnEf2qY70Xf062OYy4pQZIT74D4HjOcAIqrTSN3qs/a13RQBw=="/>
+            <enclosure url="https://github.com/nexy-apps/pinshot/releases/download/v0.3.4-beta.1/Pinshot-0.3.4-beta.1.zip" length="6168694" type="application/octet-stream" sparkle:edSignature="Zcv/MBDWJYMLPJ8a8d4VyPEunbO2e6nyh8enRG7DjA7PVIYwMbbTlTL/ICpEsW1AV+LIM5ZwEhdXdiy7UkbJDg=="/>
         </item>
     </channel>
 </rss>
