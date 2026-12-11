@@ -3,29 +3,26 @@
     <channel>
         <title>Pinstage</title>
         <item>
-            <title>0.6.0</title>
-            <pubDate>Sat, 12 Dec 2026 00:07:42 +0900</pubDate>
+            <title>0.6.1</title>
+            <pubDate>Sat, 12 Dec 2026 00:20:19 +0900</pubDate>
             <link>https://github.com/nexy-apps/pinstage</link>
-            <sparkle:version>18</sparkle:version>
-            <sparkle:shortVersionString>0.6.0</sparkle:shortVersionString>
+            <sparkle:version>19</sparkle:version>
+            <sparkle:shortVersionString>0.6.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description xml:lang="ja" sparkle:format="markdown"><![CDATA[## この版の変更（0.6.0）
+            <description xml:lang="ja" sparkle:format="markdown"><![CDATA[## この版の変更（0.6.1）
 
 
-### 新しいこと
+### 変えたこと
 
-- **ウインドウバーの出し方に「常に隠す」を足しました。** 画面の端にポインタを寄せても出さず、⌃⌥S かメニューで出したときだけ出します（ポインタを一度ウインドウバーに入れて離すと隠れます）。ステージは画面いっぱいになります。メニューバーのアイコンか、設定の「ウインドウバー」→「出し方」で選べます
-
-### 直したこと
-
-- **新しいウインドウを開いていないのに、同じアプリのアイコンがウインドウバーに 2 つ並ぶことがある問題に手を入れました。** アプリが裏で使う透明なウインドウは並べず、同じウインドウを 2 回数えないようにしました
+- **ステージの並べ方のメニューを、ステージのものだと分かる名前にしました。** ウインドウバーの上の帯のメニューの見出しを「ステージの並べ方」に、「いまの並びを型として登録」を「ステージの並びを型として登録」に変えました（「…から型を作る…」も同じ）
+- **設定とメニューの言葉を、意味が伝わりやすくしました。** 設定のタブ「型」は「並べ方の型」、デスクトップボタンの「並べ方」は「ボタンの種類」、「形式」は「表示形式」、「ステージとの間」は「ステージとのすき間」、「1 枚だけ出すときの大きさ」は「ウインドウを 1 つだけ出すときの大きさ」になります。メニューバーの「新しい型…」は「並べ方の型を作る…」になります
 
 ]]></description>
-            <description xml:lang="en" sparkle:format="markdown"><![CDATA[## What’s New in 0.6.0
+            <description xml:lang="en" sparkle:format="markdown"><![CDATA[## What’s New in 0.6.1
 
-Added an “Always hide” option for the Window Bar: it never appears at the screen edge and shows only when you press Control-Option-S or use the menu. Addressed an app’s icon sometimes appearing twice in the Window Bar even though no new window was opened.
+Clarified labels: the Window Bar’s layout menu is now titled “Stage Layout” with “Save Stage Arrangement as Layout” and “New Layout from Stage Arrangement…”, and the desktop button setting is now called “Buttons”.
 ]]></description>
-            <enclosure url="https://github.com/nexy-apps/pinstage/releases/download/v0.6.0-beta.1/Pinstage-0.6.0-beta.1.zip" length="6027438" type="application/octet-stream" sparkle:edSignature="285BwHffbLzEchLb80D5E239xqehgvvhG4E0Q+bJ6a8HCLGjlWpVt8RcVi3HIMYIAlpwq2OBn6qrstZ/3ZTHAA=="/>
+            <enclosure url="https://github.com/nexy-apps/pinstage/releases/download/v0.6.1-beta.1/Pinstage-0.6.1-beta.1.zip" length="6028113" type="application/octet-stream" sparkle:edSignature="o8jZT+L1r+sE4FHgLJZB47MrRqgrYxUVWPenlU5/56TCMKuzhGInjEY970NfAI5j5U38GAXaWYyQJtOPva6qCA=="/>
         </item>
     </channel>
 </rss>
