@@ -3,28 +3,29 @@
     <channel>
         <title>Pinstage</title>
         <item>
-            <title>0.5.1</title>
-            <pubDate>Wed, 09 Dec 2026 15:40:47 +0900</pubDate>
+            <title>0.6.0</title>
+            <pubDate>Sat, 12 Dec 2026 00:07:42 +0900</pubDate>
             <link>https://github.com/nexy-apps/pinstage</link>
-            <sparkle:version>17</sparkle:version>
-            <sparkle:shortVersionString>0.5.1</sparkle:shortVersionString>
+            <sparkle:version>18</sparkle:version>
+            <sparkle:shortVersionString>0.6.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description xml:lang="ja" sparkle:format="markdown"><![CDATA[## この版の変更（0.5.1）
+            <description xml:lang="ja" sparkle:format="markdown"><![CDATA[## この版の変更（0.6.0）
 
+
+### 新しいこと
+
+- **ウインドウバーの出し方に「常に隠す」を足しました。** 画面の端にポインタを寄せても出さず、⌃⌥S かメニューで出したときだけ出します（ポインタを一度ウインドウバーに入れて離すと隠れます）。ステージは画面いっぱいになります。メニューバーのアイコンか、設定の「ウインドウバー」→「出し方」で選べます
 
 ### 直したこと
 
-- **ウインドウスイッチャーで、グループ名やアプリ一覧の名前だけが合うときも、検索結果を表示します。** グループだけが合うときは Enter でも呼び出せます
-- **× で閉じても隠れるだけのウインドウが、検索やすばやい ⌥Tab の候補に残るのを直しました。** 外したディスプレイのステージの印も、スイッチャーには出なくなります
-- **アプリ一覧でウインドウを連れてくるときは、Dock の割り当てを変える直前に行き先を確かめます。** 待っている間に別のデスクトップに移っていたら、そのアプリの移動を中止します
-- **検索・ウインドウスイッチャー・アプリ一覧の表示や、キーボードでの操作をそろえました。** ウインドウバーなどの操作ボタンに VoiceOver 用の名前も補いました
+- **新しいウインドウを開いていないのに、同じアプリのアイコンがウインドウバーに 2 つ並ぶことがある問題に手を入れました。** アプリが裏で使う透明なウインドウは並べず、同じウインドウを 2 回数えないようにしました
 
 ]]></description>
-            <description xml:lang="en" sparkle:format="markdown"><![CDATA[## What’s New in 0.5.1
+            <description xml:lang="en" sparkle:format="markdown"><![CDATA[## What’s New in 0.6.0
 
-The Window Switcher now shows results that match only a group or App Set name. Windows that merely hide when closed no longer appear in search or interrupt a quick Option-Tab. The switcher no longer marks windows as staged on a disconnected display. App Sets recheck the destination before using the Dock to move windows. Panel appearance, keyboard handling, and VoiceOver labels are more consistent.
+Added an “Always hide” option for the Window Bar: it never appears at the screen edge and shows only when you press Control-Option-S or use the menu. Addressed an app’s icon sometimes appearing twice in the Window Bar even though no new window was opened.
 ]]></description>
-            <enclosure url="https://github.com/nexy-apps/pinstage/releases/download/v0.5.1-beta.1/Pinstage-0.5.1-beta.1.zip" length="6024443" type="application/octet-stream" sparkle:edSignature="9nKKCHYjrVWYy8XwUIsUkcLsvU2l93jPE/WIpAydPHarjVFs/kAMJ+axW2S3nvqy6pnm1T6dqySmVEXNVn0yAQ=="/>
+            <enclosure url="https://github.com/nexy-apps/pinstage/releases/download/v0.6.0-beta.1/Pinstage-0.6.0-beta.1.zip" length="6027438" type="application/octet-stream" sparkle:edSignature="285BwHffbLzEchLb80D5E239xqehgvvhG4E0Q+bJ6a8HCLGjlWpVt8RcVi3HIMYIAlpwq2OBn6qrstZ/3ZTHAA=="/>
         </item>
     </channel>
 </rss>
