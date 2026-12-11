@@ -3,26 +3,27 @@
     <channel>
         <title>Pinstage</title>
         <item>
-            <title>0.6.1</title>
-            <pubDate>Sat, 12 Dec 2026 00:20:19 +0900</pubDate>
+            <title>0.6.2</title>
+            <pubDate>Sat, 12 Dec 2026 00:43:21 +0900</pubDate>
             <link>https://github.com/nexy-apps/pinstage</link>
-            <sparkle:version>19</sparkle:version>
-            <sparkle:shortVersionString>0.6.1</sparkle:shortVersionString>
+            <sparkle:version>20</sparkle:version>
+            <sparkle:shortVersionString>0.6.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description xml:lang="ja" sparkle:format="markdown"><![CDATA[## この版の変更（0.6.1）
+            <description xml:lang="ja" sparkle:format="markdown"><![CDATA[## この版の変更（0.6.2）
 
 
 ### 変えたこと
 
-- **ステージの並べ方のメニューを、ステージのものだと分かる名前にしました。** ウインドウバーの上の帯のメニューの見出しを「ステージの並べ方」に、「いまの並びを型として登録」を「ステージの並びを型として登録」に変えました（「…から型を作る…」も同じ）
-- **設定とメニューの言葉を、意味が伝わりやすくしました。** 設定のタブ「型」は「並べ方の型」、デスクトップボタンの「並べ方」は「ボタンの種類」、「形式」は「表示形式」、「ステージとの間」は「ステージとのすき間」、「1 枚だけ出すときの大きさ」は「ウインドウを 1 つだけ出すときの大きさ」になります。メニューバーの「新しい型…」は「並べ方の型を作る…」になります
+- **「常に出す」のときは、ウインドウバーを隠せないようにしました。** メニューバーの「ウインドウバーを隠す」は「自動で隠す」「常に隠す」のときだけ出ます。「常に出す」で ⌃⌥S を押すと、警告音が鳴ります
+- **設定の「ウインドウスイッチャー」と「ショートカット」のタブを短くしました。** 開いているときに使えるキーの一覧と、グループ（⌃⌥1〜9）の 9 行は、押すと開くようにしました
+- **画面の言葉を、読みやすくしました。** スイッチャーのキーの説明を短くし、意味の取りにくい説明（「まとめボタン」の説明など）を書き直しました
 
 ]]></description>
-            <description xml:lang="en" sparkle:format="markdown"><![CDATA[## What’s New in 0.6.1
+            <description xml:lang="en" sparkle:format="markdown"><![CDATA[## What’s New in 0.6.2
 
-Clarified labels: the Window Bar’s layout menu is now titled “Stage Layout” with “Save Stage Arrangement as Layout” and “New Layout from Stage Arrangement…”, and the desktop button setting is now called “Buttons”.
+The Window Bar can no longer be hidden while set to “Always show”; the Hide Window Bar menu item appears only for “Auto-hide” and “Always hide”. The Window Switcher and Shortcuts settings tabs are shorter: the key list and the group shortcuts now expand when clicked. Some labels and descriptions were reworded for clarity.
 ]]></description>
-            <enclosure url="https://github.com/nexy-apps/pinstage/releases/download/v0.6.1-beta.1/Pinstage-0.6.1-beta.1.zip" length="6028113" type="application/octet-stream" sparkle:edSignature="o8jZT+L1r+sE4FHgLJZB47MrRqgrYxUVWPenlU5/56TCMKuzhGInjEY970NfAI5j5U38GAXaWYyQJtOPva6qCA=="/>
+            <enclosure url="https://github.com/nexy-apps/pinstage/releases/download/v0.6.2-beta.1/Pinstage-0.6.2-beta.1.zip" length="6034797" type="application/octet-stream" sparkle:edSignature="pfDZik6pGZl8Bqtku5amFDpIQlN77r7NHdqz0MNKAdzq1lvCF73rGZN0abME2pwBqF8ybhQ91Q9s4JjA4OPKCQ=="/>
         </item>
     </channel>
 </rss>
