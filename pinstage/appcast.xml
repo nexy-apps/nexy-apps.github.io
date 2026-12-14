@@ -3,29 +3,30 @@
     <channel>
         <title>Pinstage</title>
         <item>
-            <title>0.8.1</title>
-            <pubDate>Tue, 15 Dec 2026 01:18:22 +0900</pubDate>
+            <title>0.9.0</title>
+            <pubDate>Tue, 15 Dec 2026 02:37:48 +0900</pubDate>
             <link>https://github.com/nexy-apps/pinstage</link>
-            <sparkle:version>24</sparkle:version>
-            <sparkle:shortVersionString>0.8.1</sparkle:shortVersionString>
+            <sparkle:version>25</sparkle:version>
+            <sparkle:shortVersionString>0.9.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description xml:lang="ja" sparkle:format="markdown"><![CDATA[## この版の変更（0.8.1）
+            <description xml:lang="ja" sparkle:format="markdown"><![CDATA[## この版の変更（0.9.0）
 
 
 ### 新しいこと
 
-- **ウインドウスイッチャーからも、右クリックでアプリグループに追加できるようにしました。** 一覧・アイコン・サムネイルのどの表示でも、ウインドウを右クリックして既存グループへの追加・新しいグループの作成・グループからの解除ができます。⌘＋クリックやスペースキーで複数に ✓ を付けた状態で右クリックすると、選んだアプリをまとめてグループに入れられます
+- **アプリグループを別のディスプレイへまとめて移せるようにしました。** ウインドウバーのグループ見出しを別のバーへドラッグすると、青い挿入線の位置にグループの順番を揃えて移動できます。ステージやウインドウセットへも、グループ内のウインドウをまとめて追加できます。
+- **ウインドウスイッチャーの中でもディスプレイ間をドラッグで移動できます。** 別々のディスプレイの「現在」欄の間で、ウインドウを単体でも、✓ を付けてまとめても、アプリグループごとでも移せます。
 
-### 直したこと
+### 変えたこと
 
-- **ウインドウバーで複数選択して右クリックしたとき、1 つしかアプリグループに入らなかった問題を直しました。** 複数のアプリを ⌘＋クリックで選んで選択中の行を右クリックすると、「アプリグループに入れる（N 個）」から選んだアプリをまとめてグループへ入れられます
+- **移動できない仮想デスクトップ欄がわかるようになりました。** ウインドウスイッチャーでドラッグ中に別の仮想デスクトップ欄へ重ねると、禁止カーソルと案内が表示されます。
 
 ]]></description>
-            <description xml:lang="en" sparkle:format="markdown"><![CDATA[## What’s New in 0.8.1
+            <description xml:lang="en" sparkle:format="markdown"><![CDATA[## What’s New in 0.9.0
 
-Add single or multi-selected apps to app groups directly from the Window Switcher context menu, and fixed the Window Bar context menu so "Add to App Group" applies to all selected apps at once instead of only the right-clicked item.
+Drag app groups between displays from the Window Bar, with an insertion line showing the new group order. The Window Switcher can move individual windows, checked windows, or app groups between the current desktops of different displays. A prohibited cursor and message appear over virtual desktops that cannot accept the drop.
 ]]></description>
-            <enclosure url="https://github.com/nexy-apps/pinstage/releases/download/v0.8.1-beta.1/Pinstage-0.8.1-beta.1.zip" length="6919217" type="application/octet-stream" sparkle:edSignature="IuTrwtTWEgHXezVMT9XORm7op4cfP0+kwX6jIx3FAQ71tjfojF3/JlZqVEJxPWFma0GQlvJcJSEY48wV844mCg=="/>
+            <enclosure url="https://github.com/nexy-apps/pinstage/releases/download/v0.9.0-beta.1/Pinstage-0.9.0-beta.1.zip" length="6976863" type="application/octet-stream" sparkle:edSignature="45GpVc5eNVbpsre7bnkZTo5PZfFZ3sUNntBos4aUwIvBUxiNRnWs1xL0hTnZ1cDVEziOg2PzM2BrJrHI+9TnCQ=="/>
         </item>
     </channel>
 </rss>
