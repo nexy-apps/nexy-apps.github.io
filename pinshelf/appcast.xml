@@ -3,33 +3,26 @@
     <channel>
         <title>Pinshelf</title>
         <item>
-            <title>0.3.1</title>
-            <pubDate>Tue, 08 Dec 2026 21:31:17 +0900</pubDate>
+            <title>0.3.2</title>
+            <pubDate>Tue, 22 Dec 2026 21:57:56 +0900</pubDate>
             <link>https://github.com/nexy-apps/pinshelf</link>
-            <sparkle:version>14</sparkle:version>
-            <sparkle:shortVersionString>0.3.1</sparkle:shortVersionString>
+            <sparkle:version>15</sparkle:version>
+            <sparkle:shortVersionString>0.3.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description xml:lang="ja" sparkle:format="markdown"><![CDATA[## この版の変更（0.3.1）
+            <description xml:lang="ja" sparkle:format="markdown"><![CDATA[## この版の変更（0.3.2）
 
 
 ### 変えたこと
 
-- **設定画面やメニューの言葉づかいと英語表示を整えました。** 自動片付けのアイコンを時計のマークにそろえ、「ポインタ」「お気に入りから外す」「アップデート」などの表現と英語訳を統一しました
-
-### 直したこと
-
-- **画面の端にしまった棚が空になったときに、自動でたたまないことがあったのを直しました。** 浮いた棚を画面の端へしまったあと、中身をすべて取り出してポインタを離すと、設定どおりに帯へたたむ（または閉じる）ようになります
-- **棚の右クリックメニューの「貼り付け」の状態が古いままになるのを直しました。** 棚を開いたときや右クリックしたときにクリップボードを確かめ直し、貼り付けられるかどうかを正しく反映します
-- **起動した直後に右クリックの「サービス」が反応しないことがあったのを直しました。** 起動時にすぐ受け口を登録するようにしました
-- **ドラッグ中に修飾キーで棚を出すとき、ほかのキーと同時押ししていたときの誤反応を直しました。** ドラッグを始めた時点でほかの修飾キーと一緒に押していた場合は、いったん離して押し直したときに棚が出るようになります
-- **メニューバー周りや更新確認の細かい不具合を直しました。** 棚からメニューバーのアイコンへ自分の棚の中身を落としたときの挙動や、更新の確認ウィンドウの切り替わり・内部の待機処理を整えました
+- **画面全体の日本語の言葉づかいと英語表示を見直しました。** 設定画面・棚のメニュー・お気に入り一覧・説明の吹き出しなどの表現をより自然な日本語に整え、システム設定の「ログイン項目と機能拡張」やアップデートの画面に合わせた案内にそろえました
+- **VoiceOver での読み上げを改善しました。** 棚の見出しのアイコンボタン（閉じる・しまう・お気に入り・メニュー・開いたままにするピンの状態・帯にたたむ・元に戻す）や中身の操作ボタン、画面の端にたたんだ帯に読み上げ用の名前を付けました
 
 ]]></description>
-            <description xml:lang="en" sparkle:format="markdown"><![CDATA[## What’s New in 0.3.1
+            <description xml:lang="en" sparkle:format="markdown"><![CDATA[## What’s New in 0.3.2
 
-Polished labels, tooltips, and English translations, and updated the Auto Clear badge icon to a clock. Fixed an issue where docked shelves stayed open after being emptied, refreshed the Paste menu item state to match the clipboard, registered the Services menu handler immediately on launch, fixed modifier-key triggering when other keys were held at drag start, and improved menu bar drop handling and update-check reliability.
+Refined Japanese wording and English translations across Settings, shelf menus, Favorites, and tooltips (including updated System Settings > General > Login Items & Extensions guidance), and added VoiceOver accessibility labels and state values for shelf header buttons, item action buttons, and folded edge strips.
 ]]></description>
-            <enclosure url="https://github.com/nexy-apps/pinshelf/releases/download/v0.3.1-beta.1/Pinshelf-0.3.1-beta.1.zip" length="3800233" type="application/octet-stream" sparkle:edSignature="oh/TCZHxjQC9xOcNb00d+CHSZBkhpxQsYEB+jjCJvVYAd2pxGJpZLLVU+2SInF0KEoWh+ML8OZTuhKgNaq1fCA=="/>
+            <enclosure url="https://github.com/nexy-apps/pinshelf/releases/download/v0.3.2-beta.1/Pinshelf-0.3.2-beta.1.zip" length="3811328" type="application/octet-stream" sparkle:edSignature="WzeZfrQ3JCFCcjhPOVdp4WbdRURTRaBHBQqAPGEshV4/PTmxwnlOSreNZ39CVYEnaKQEAKfHUSdrjqir8b5qAQ=="/>
         </item>
     </channel>
 </rss>
