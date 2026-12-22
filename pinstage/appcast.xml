@@ -3,30 +3,17 @@
     <channel>
         <title>Pinstage</title>
         <item>
-            <title>0.9.0</title>
-            <pubDate>Tue, 15 Dec 2026 02:37:48 +0900</pubDate>
+            <title>0.10.0</title>
+            <pubDate>Tue, 22 Dec 2026 22:03:06 +0900</pubDate>
             <link>https://github.com/nexy-apps/pinstage</link>
-            <sparkle:version>25</sparkle:version>
-            <sparkle:shortVersionString>0.9.0</sparkle:shortVersionString>
+            <sparkle:version>26</sparkle:version>
+            <sparkle:shortVersionString>0.10.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description xml:lang="ja" sparkle:format="markdown"><![CDATA[## この版の変更（0.9.0）
+            <description sparkle:format="markdown"><![CDATA[## この版の変更（0.10.0）
 
-
-### 新しいこと
-
-- **アプリグループを別のディスプレイへまとめて移せるようにしました。** ウインドウバーのグループ見出しを別のバーへドラッグすると、青い挿入線の位置にグループの順番を揃えて移動できます。ステージやウインドウセットへも、グループ内のウインドウをまとめて追加できます。
-- **ウインドウスイッチャーの中でもディスプレイ間をドラッグで移動できます。** 別々のディスプレイの「現在」欄の間で、ウインドウを単体でも、✓ を付けてまとめても、アプリグループごとでも移せます。
-
-### 変えたこと
-
-- **移動できない仮想デスクトップ欄がわかるようになりました。** ウインドウスイッチャーでドラッグ中に別の仮想デスクトップ欄へ重ねると、禁止カーソルと案内が表示されます。
-
+<!-- 書き方は Pin シリーズで共通（共通のノート「Pinシリーズの決まり」の 7 の節）：小見出しは「新しいこと → 変えたこと → 直したこと」のうちあるものだけ。各行は「**一言。** くわしい説明」。最後に **English:** Drag an app just outside a group frame in the Window Bar or Window Switcher to fix it on its own between groups, or mix groups and individual apps in any order in Settings. Drag an app past the dashed divider to make it “Not Fixed” again. Dragging a window to another display's Window Bar now moves only that window, even when windows of the same app are grouped. Windows of the same app are now grouped per display, so reordering one bar no longer changes the other. Apps dropped among “Not Fixed” windows in the Window Switcher now land at the insertion line.
 ]]></description>
-            <description xml:lang="en" sparkle:format="markdown"><![CDATA[## What’s New in 0.9.0
-
-Drag app groups between displays from the Window Bar, with an insertion line showing the new group order. The Window Switcher can move individual windows, checked windows, or app groups between the current desktops of different displays. A prohibited cursor and message appear over virtual desktops that cannot accept the drop.
-]]></description>
-            <enclosure url="https://github.com/nexy-apps/pinstage/releases/download/v0.9.0-beta.1/Pinstage-0.9.0-beta.1.zip" length="6976863" type="application/octet-stream" sparkle:edSignature="45GpVc5eNVbpsre7bnkZTo5PZfFZ3sUNntBos4aUwIvBUxiNRnWs1xL0hTnZ1cDVEziOg2PzM2BrJrHI+9TnCQ=="/>
+            <enclosure url="https://github.com/nexy-apps/pinstage/releases/download/v0.10.0-beta.1/Pinstage-0.10.0-beta.1.zip" length="7156823" type="application/octet-stream" sparkle:edSignature="Wl5eQba4EGN5thSFn1x1SIyCYw3lC7o+kjoMAh/N/RXCYVBQaroFyRKdQsFOuoiahRO5AAocUwzFyhunoZWYAQ=="/>
         </item>
     </channel>
 </rss>
