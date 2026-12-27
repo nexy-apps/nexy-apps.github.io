@@ -3,29 +3,29 @@
     <channel>
         <title>Pinshot</title>
         <item>
-            <title>0.3.5</title>
-            <pubDate>Tue, 22 Dec 2026 23:06:17 +0900</pubDate>
+            <title>0.4.0</title>
+            <pubDate>Sun, 27 Dec 2026 20:29:18 +0900</pubDate>
             <link>https://github.com/nexy-apps/pinshot</link>
-            <sparkle:version>15</sparkle:version>
-            <sparkle:shortVersionString>0.3.5</sparkle:shortVersionString>
+            <sparkle:version>16</sparkle:version>
+            <sparkle:shortVersionString>0.4.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description xml:lang="ja" sparkle:format="markdown"><![CDATA[## この版の変更（0.3.5）
+            <description xml:lang="ja" sparkle:format="markdown"><![CDATA[## この版の変更（0.4.0）
 
 
-### 変えたこと
+### 新しいこと
 
-- **画面全体の日本語の言葉づかいと英語表示を見直しました。** 設定画面・メニューバー・浮かせた画像の操作バーと編集ツールバー・履歴（画像／文字／録画／共有）・Gyazo 接続案内・権限の説明などの表現をより自然な日本語に整え、英語訳もあわせて統一しました
+- **録画でカーソルを目立たせられるようになりました。** カーソルの下に薄い円を敷き、クリックすると波紋が広がります。範囲を選ぶ画面の下のバーの「カーソル」か、メニューバーの「カーソルの強調」でオンにし、円の色（黄・赤・緑・青）と大きさ（小・中・大）を選べます（初期設定はオフ）。文字の入力中に円を隠すかは、設定の「一般」→「録画」で選べます
 
 ### 直したこと
 
-- **アップロード先をまだ設定していないときのボタン説明やメニュー文言が崩れるのを直しました。** 共有リンクのボタンや録画の右クリックメニューなどで、アップロード先が未設定のときに保存先名の部分が抜けて不自然な文になっていた箇所を、自然な案内に出し分けるようにしました
+- **画面全体などの録画に、操作パネルや赤い点線の枠が写ることがあるのを直しました。** 操作パネルが録画の範囲に重なっているときも、録画には写りません
 
 ]]></description>
-            <description xml:lang="en" sparkle:format="markdown"><![CDATA[## What’s New in 0.3.5
+            <description xml:lang="en" sparkle:format="markdown"><![CDATA[## What’s New in 0.4.0
 
-Refined Japanese wording and English translations across Settings, menu bar items, pinned image and editor toolbars, History tabs, Gyazo connection setup, and permission prompts. Also fixed broken tooltip and menu labels when no upload destination is configured.
+You can now highlight the pointer in recordings with a soft circle and click ripples. Turn it on with Pointer in the capture bar or Pointer Highlight in the menu bar, then choose the color and size; whether the circle hides while you type is in Settings > General. Also fixed the recording controls and the dashed outline sometimes appearing in recordings.
 ]]></description>
-            <enclosure url="https://github.com/nexy-apps/pinshot/releases/download/v0.3.5-beta.1/Pinshot-0.3.5-beta.1.zip" length="6176091" type="application/octet-stream" sparkle:edSignature="G303Mt5ISGvNtEJuNptxPwq/cYLLrN/2dFZO+pF7zPnNOf9kjYel7SiD0HITWuHCuiqyaG3d9bbc9c8a3WwzAw=="/>
+            <enclosure url="https://github.com/nexy-apps/pinshot/releases/download/v0.4.0-beta.1/Pinshot-0.4.0-beta.1.zip" length="6281120" type="application/octet-stream" sparkle:edSignature="fFTjL3L0+vXaEvsxLpf26XJJldjxl45x7HpGfUJwOCL4daRARldKkPmi3iCbnEpuWeZX+YYv0kuP3j/1Vi4JDQ=="/>
         </item>
     </channel>
 </rss>
